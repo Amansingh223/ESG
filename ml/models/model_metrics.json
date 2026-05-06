@@ -1,0 +1,42 @@
+{
+  "dataset_rows": 1200,
+  "target_rate": 0.71,
+  "best_model": "Random Forest",
+  "models": [
+    {
+      "model": "Random Forest",
+      "accuracy": 0.7386,
+      "precision": 0.7398,
+      "recall": 0.9733,
+      "f1": 0.8406,
+      "roc_auc": 0.7886,
+      "classification_report": {
+        "0": {
+          "precision": 0.7222222222222222,
+          "recall": 0.16883116883116883,
+          "f1-score": 0.2736842105263158,
+          "support": 77.0
+        },
+        "1": {
+          "precision": 0.7398373983739838,
+          "recall": 0.9732620320855615,
+          "f1-score": 0.8406466512702079,
+          "support": 187.0
+        },
+        "accuracy": 0.7386363636363636,
+        "macro avg": {
+          "precision": 0.731029810298103,
+          "recall": 0.5710466004583652,
+          "f1-score": 0.5571654308982619,
+          "support": 264.0
+        },
+        "weighted avg": {
+          "precision": 0.7346996386630533,
+          "recall": 0.7386363636363636,
+          "f1-score": 0.6752826060532393,
+          "support": 264.0
+        }
+      }
+    }
+  ]
+}
